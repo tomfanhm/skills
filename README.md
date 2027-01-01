@@ -21,6 +21,7 @@ npx skills add tomfanhm/skills --skill <skill-name>
 | Skill | Description | Invocation |
 | --- | --- | --- |
 | [`repo-foundation-setup`](skills/repo-foundation-setup/SKILL.md) | Inspect a repository, handle edge cases, recommend modern foundation tools (formatter, linter, type checker, git hooks, CI, templates), and implement the user-approved setup. | Model-Invoked |
+| [`repo-structure-setup`](skills/repo-structure-setup/SKILL.md) | Inspect a repository, handle empty or existing-codebase edge cases, propose idiomatic folder structures and conventions, confirm a preview and task list, and scaffold the approved layout. | Model-Invoked |
 
 ## Repository Layout
 
