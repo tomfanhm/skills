@@ -18,11 +18,9 @@ npx skills add tomfanhm/skills --skill <skill-name>
 
 ## Available Skills
 
-> No skills published yet. New skills will be listed here as they are added under [`skills/`](skills/).
-
 | Skill | Description | Invocation |
 | --- | --- | --- |
-| _Coming soon_ | — | — |
+| [`repo-foundation-setup`](skills/repo-foundation-setup/SKILL.md) | Inspect a repository, handle edge cases, recommend modern foundation tools (formatter, linter, type checker, git hooks, CI, templates), and implement the user-approved setup. | Model-Invoked |
 
 ## Repository Layout
 
