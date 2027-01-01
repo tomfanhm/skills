@@ -1,0 +1,34 @@
+name: Skill Request
+description: Propose a new agent skill to add to this repository.
+title: "[Skill]: "
+labels: ["enhancement", "skill-request"]
+body:
+  - type: input
+    id: skill-name
+    attributes:
+      label: Proposed skill name
+      description: Lowercase kebab-case identifier (e.g., `api-error-audit`).
+      placeholder: my-new-skill
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Use Case
+      description: What recurring task should this skill help an agent perform?
+    validations:
+      required: true
+  - type: textarea
+    id: triggers
+    attributes:
+      label: Trigger Conditions
+      description: When should an agent load this skill (or should it be user-invoked only)?
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Context
+      description: Examples, target tools/frameworks, or reference links.
+    validations:
+      required: false
